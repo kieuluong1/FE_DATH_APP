@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "180074564282",
+    "project_id": "homestaymb",
+    "storage_bucket": "homestaymb.firebasestorage.app",
+    "firebase_url": "https://homestaymb.firebaseio.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180074564282:android:64945722b2df30534d1083",
+        "android_client_info": {
+          "package_name": "com.homestay_mobile"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "180074564282-2q75u4l4jjla0ub94h7miltb95ftae0p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.homestay_mobile",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "180074564282-65h73vnhpp2sm9u1viv8vcjtldnbog41.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCrpr14Mv-fW4sKG5il9WYDsTq9_4kDu0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "180074564282-65h73vnhpp2sm9u1viv8vcjtldnbog41.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
